@@ -1,0 +1,191 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100d1c;
+    color: #ffffff;
+}
+
+.header {
+    text-align: center;
+    padding: 35px 15px;
+    background: linear-gradient(120deg, #32145c, #6d28d9);
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px;
+    background: #1d1830;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: #c4a5ff;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #c4a5ff;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card, .panel {
+    background: #211a35;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #49336d;
+}
+
+.stat-card h3 {
+    color: #bba4e8;
+    margin-bottom: 12px;
+}
+
+.stat-card p {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 7px;
+    border: 1px solid #60478b;
+    background: #171126;
+    color: white;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #8b5cf6;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #6d28d9;
+}
+
+.participants {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.participants label {
+    background: #302448;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.participants input {
+    width: auto;
+    margin-right: 8px;
+}
+
+#friendList {
+    margin-top: 15px;
+    padding-left: 25px;
+}
+
+#friendList li {
+    margin: 10px 0;
+}
+
+.data-card {
+    background: #302448;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 12px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #1d1830;
+    color: #bba4e8;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+}
+#customSplitSection {
+    margin-top: 18px;
+    padding: 16px;
+    border: 1px solid #7547a8;
+    border-radius: 12px;
+    background: rgba(100, 60, 150, 0.12);
+}
+
+#customSplitSection[hidden] {
+    display: none;
+}
+
+#customShareInputs {
+    display: grid;
+    gap: 12px;
+}
+
+#customShareInputs label {
+    display: grid;
+    gap: 6px;
+}
+
+#customShareInputs input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+#shareTotal {
+    margin-top: 12px;
+    font-weight: bold;
+}

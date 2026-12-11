@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CashFlow Minimizer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>CashFlow Minimizer</h1>
+        <p>Manage shared expenses and simplify settlements.</p>
+    </header>
+
+    <nav class="navigation">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#friends">Friends</a>
+        <a href="#expenses">Expenses</a>
+        <a href="#balances">Balances</a>
+        <a href="#settlements">Settlements</a>
+    </nav>
+
+    <main class="container">
+
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total Friends</h3>
+                    <p id="totalFriends">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Total Expenses</h3>
+                    <p id="totalExpenses">₹0.00</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Transactions</h3>
+                    <p id="totalTransactions">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="friends" class="panel">
+            <h2>Manage Friends</h2>
+            <form id="friendForm">
+                <input type="text" id="friendName"
+                       placeholder="Enter friend name" required>
+                <button type="submit">Add Friend</button>
+            </form>
+            <ul id="friendList"></ul>
+        </section>
+
+        <section id="expenses" class="panel">
+            <h2>Add Expense</h2>
+           <form id="expenseForm">
+
+    <input type="text" id="description"
+           placeholder="Expense description" required>
+
+    <input type="number" id="amount"
+           placeholder="Amount (₹)" min="0.01"
+           step="0.01" required>
+
+    <label for="paidBy">Who Paid the Bill?</label>
+    <select id="paidBy" required>
+        <option value="">Select friend</option>
+    </select>
+
+    <label>Select Participants</label>
+    <div id="participants" class="participants"></div>
+
+    <label for="splitType">How to Split the Bill?</label>
+    <select id="splitType">
+        <option value="equal">Equal Split</option>
+        <option value="custom">Custom Split</option>
+    </select>
+
+    <div id="customSplitSection" hidden>
+        <h3>Enter Each Person's Share</h3>
+        <div id="customShareInputs"></div>
+        <p id="shareTotal">Allocated: ₹0.00</p>
+    </div>
+
+    <button type="submit">Add Expense</button>
+
+</form>
+
+            <h3>Expense History</h3>
+            <div id="expenseList"></div>
+        </section>
+
+        <section id="balances" class="panel">
+            <h2>Friend Balances</h2>
+            <div id="balanceList"></div>
+        </section>
+
+        <section id="settlements" class="panel">
+            <h2>Settlement Plan</h2>
+            <button id="settlementButton">Calculate Settlements</button>
+            <div id="settlementList"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CashFlow Minimizer | Expense Management System</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
